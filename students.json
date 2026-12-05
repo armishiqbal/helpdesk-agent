@@ -1,0 +1,17 @@
+{
+  "S001": {
+    "name": "Ali Khan",
+    "semester": 7,
+    "marks": {"Artificial Intelligence": 82, "Software Engineering": 76, "Databases": 88}
+  },
+  "S002": {
+    "name": "Sara Ahmed",
+    "semester": 7,
+    "marks": {"Artificial Intelligence": 91, "Software Engineering": 85, "Databases": 79}
+  },
+  "S003": {
+    "name": "Usman Raza",
+    "semester": 5,
+    "marks": {"Operating Systems": 68, "Data Structures": 74, "Networks": 71}
+  }
+}
