@@ -1,0 +1,4 @@
+id,student_id,subject,details,status,created_at
+1,S001,Transcript request,Please issue my official transcript for the scholarship application.,open,2026-11-20 10:15:00
+2,S002,Fee installment request,I need to pay my semester 7 fee in two installments due to a family emergency.,open,2026-11-22 09:40:00
+3,S003,Lab access complaint,I could not access the Networks lab on Tuesday. Please check my card.,open,2026-11-25 14:05:00

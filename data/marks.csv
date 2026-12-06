@@ -1,0 +1,10 @@
+student_id,course,marks
+S001,Artificial Intelligence,82
+S001,Software Engineering,76
+S001,Databases,88
+S002,Artificial Intelligence,91
+S002,Software Engineering,85
+S002,Databases,79
+S003,Operating Systems,68
+S003,Data Structures,74
+S003,Networks,71
